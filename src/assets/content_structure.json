@@ -1,0 +1,76 @@
+{
+  "brand": {
+    "name": "Istabrq",
+    "tagline": "Elegant Arabic Fashion",
+    "description": "Discover the perfect blend of traditional elegance and contemporary style with Istabrq's exclusive collection of modest fashion for the modern Arabic woman."
+  },
+  "collections": [
+    {
+      "id": "evening",
+      "title": "Evening Collection",
+      "description": "Luxurious evening wear featuring exquisite embroidery and flowing silhouettes perfect for special occasions.",
+      "image": "/images/collection_evening_new.jpg",
+      "items": [
+        {
+          "id": "evening-abaya-1",
+          "name": "Golden Embroidered Abaya",
+          "price": "1,250 SAR",
+          "description": "Elegant black abaya with intricate gold embroidery, perfect for formal events and special occasions.",
+          "images": ["/images/item_abaya_1.jpg"],
+          "sizes": ["S", "M", "L", "XL"],
+          "colors": ["Black", "Navy"]
+        },
+        {
+          "id": "evening-dress-1",
+          "name": "Silk Evening Dress",
+          "price": "950 SAR",
+          "description": "Flowing silk dress with delicate beadwork, designed for elegant evening gatherings.",
+          "images": ["/images/item_dress_1.jpg"],
+          "sizes": ["S", "M", "L", "XL"],
+          "colors": ["Dusty Rose", "Champagne"]
+        }
+      ]
+    },
+    {
+      "id": "casual",
+      "title": "Casual Collection",
+      "description": "Contemporary everyday wear that combines comfort with sophisticated style for the modern woman.",
+      "image": "/images/collection_casual.jpg",
+      "items": [
+        {
+          "id": "casual-set-1",
+          "name": "Modern Modest Set",
+          "price": "650 SAR",
+          "description": "Comfortable yet stylish two-piece set perfect for daily wear and casual outings.",
+          "images": ["/images/collection_casual.jpg"],
+          "sizes": ["S", "M", "L", "XL"],
+          "colors": ["Lavender", "Sage Green", "Cream"]
+        }
+      ]
+    },
+    {
+      "id": "formal",
+      "title": "Formal Collection",
+      "description": "Professional attire that maintains elegance and modesty for the working woman.",
+      "image": "/images/collection_formal_new.jpg",
+      "items": [
+        {
+          "id": "formal-suit-1",
+          "name": "Executive Blazer Set",
+          "price": "850 SAR",
+          "description": "Sophisticated blazer and skirt combination designed for professional settings.",
+          "images": ["/images/collection_formal_new.jpg"],
+          "sizes": ["S", "M", "L", "XL"],
+          "colors": ["Beige", "Cream", "Taupe"]
+        }
+      ]
+    }
+  ],
+  "hero": {
+    "title": "Elegance Redefined",
+    "subtitle": "Discover timeless Arabic fashion that celebrates your heritage while embracing modern sophistication",
+    "image": "/images/hero_image.jpg",
+    "cta": "Explore Collections"
+  }
+}
+
